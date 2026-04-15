@@ -1,0 +1,383 @@
+<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg width="10301.33px" height="1564.6px"
+		style="transform-origin: 0px 0px 0px;" version="1.1"
+		xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style xmlns="http://www.w3.org/2000/svg" type="text/css"><![CDATA[
+		* {
+			text-rendering: geometricprecision !important;
+		}
+		]]><![CDATA[@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans'), local('NotoSans'), url("https://mirostatic.com/app/static/a73798e3d459e1bc.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Noto Sans Italic'), local('NotoSans-Italic'), url("https://mirostatic.com/app/static/a8edd710f88715d4.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Noto Sans Medium'), local('NotoSans-Medium'), url("https://mirostatic.com/app/static/006d7e33e60b9e12.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 500;
+  src: local('Noto Sans Medium Italic'), local('NotoSans-MediumItalic'), url("https://mirostatic.com/app/static/31387059566a3171.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Noto Sans SemiBold'), local('NotoSans-SemiBold'), url("https://mirostatic.com/app/static/526dd53b40975c37.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 600;
+  src: local('Noto Sans SemiBold Italic'), local('NotoSans-SemiBoldItalic'), url("https://mirostatic.com/app/static/e73d4fdd87d7e319.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Bold'), local('NotoSans-Bold'), url("https://mirostatic.com/app/static/9f11d6779c14d2bc.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Noto Sans Bold Italic'), local('NotoSans-BoldItalic'), url("https://mirostatic.com/app/static/888e13e017cedc15.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/800985e1502d12bf.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/d8a7ca42a20caea5.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/3cc74c1d3919bd5c.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/f0481285dc248cf0.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/2f5e8dcf6e47bf00.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/0e625f45b71a26f1.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/645c27eb7d93eca8.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans Hebrew';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans Hebrew Regular'), local('Noto Sans Hebrew-Regular'), url("https://mirostatic.com/app/static/7ebe1dcf0343326c.woff2") format('woff2'), url("https://mirostatic.com/app/static/6c11f037d6968262.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans Hebrew';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Hebrew Bold'), local('Noto Sans Hebrew-Bold'), url("https://mirostatic.com/app/static/d2883e2f177d0dad.woff2") format('woff2'), url("https://mirostatic.com/app/static/8546991909eadbc9.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans Japanese Regular'), local('Noto Sans Japanese-Regular'), url("https://mirostatic.com/app/static/9320b3c07ab79383.woff2") format('woff2'), url("https://mirostatic.com/app/static/a43be2cbcfc0b250.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Japanese Bold'), local('Noto Sans Japanese-Bold'), url("https://mirostatic.com/app/static/7ab032c73212439f.woff2") format('woff2'), url("https://mirostatic.com/app/static/29f177f4466bd7a1.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''), url("https://mirostatic.com/app/static/7a5b625774730d22.woff2") format('woff2'), url("https://mirostatic.com/app/static/2d84dc606f1fb88e.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  src: local(''), url("https://mirostatic.com/app/static/fa5a3d9073cdd58f.woff2") format('woff2'), url("https://mirostatic.com/app/static/7ded243557c83342.woff") format('woff');
+}
+]]></style><path id="LineHeadArrow2" d="M-12.727272727272727,-7.545454545454545 L0,0 L-12.727272727272727,7.545454545454545 Z"></path></defs><rect id="svg-board-background-color" width="100%" height="100%" fill="#f2f2f2"></rect><g width="10301.33px" height="1564.6px"  transform="translate(0, 0) scale(1) rotate(0, 5150.665, 782.3)"><svg
+	width="10301.332279935275"
+	height="1564.5961771640923"
+	style="width:10301.332279935275px; height: 1564.5961771640923px;"
+	class="diagram-widget"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="345597204886">
+		<rect x="0" y="0" width="10301.332279935275" height="1564.5961771640923" rx="0" ry="0"></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="10301.332279935275"
+			height="1564.5961771640923"
+			rx="0"
+			ry="0"
+			clip-path="url(#345597204886)"
+		></rect>
+	</g>
+	<g transform="translate(0, 0)">
+		<text x="0" y="14" font-size="14"></text>
+	</g>
+</svg>
+</g><g width="160px" height="120px"  transform="translate(247.67, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #adf0c7;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="59" /></g></g><g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="49.21728515625" y="50" width="29.5654296875" textLength="29.5654296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Start</text></g></g><g width="160px" height="120px"  transform="translate(515.67, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="16.9140625" y="42" width="98.0615234375" textLength="98.0615234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Open checkout </text><text xml:space="preserve" x="48.427734375" y="58" width="31.14453125" textLength="31.14453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >page</text></g></g><g width="244px" height="120px"  transform="translate(785.67, 277.51) scale(1) rotate(0, 122, 60)"><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #c6dcff;fill-opacity: 1"><path d="M 61 30 L118.4694427562469,1.7363396280752916A8,8,0,0,1,125.5305572437531,1.7363396280752916 L229.40310721777195,52.82120027103538A8,8,0,0,1,229.40310721777195,67.17879972896462 L125.5305572437531,118.26366037192471A8,8,0,0,1,118.4694427562469,118.26366037192471 L14.596892782228068,67.17879972896462A8,8,0,0,1,14.596892782228068,52.82120027103538 Z Z"/></g></g><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(61, 30)"><text xml:space="preserve" x="7.68310546875" y="36" width="106.6337890625" textLength="106.6337890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Is authenticated?</text></g></g><g width="160px" height="120px"  transform="translate(1051.57, 467.56) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="13.41748046875" y="50" width="101.1650390625" textLength="101.1650390625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Redirect to login</text></g></g><g width="160px" height="120px"  transform="translate(1258.58, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="0.1865234375" y="58" width="99.626953125" textLength="99.626953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Load addresses</text></g></g><g width="188px" height="120px"  transform="translate(1514.03, 277.51) scale(1) rotate(0, 94, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="188" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="8.73486328125" y="50" width="138.5302734375" textLength="138.5302734375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Select default address</text></g></g><g width="168px" height="120px"  transform="translate(1797.03, 277.51) scale(1) rotate(0, 84, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 84 0 L157.7537887487647,0A8,8,0,0,1,165.51492874992732,9.940285000290661 L139.51492874992732,113.94028500029066A8,8,0,0,1,131.7537887487647,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="18.20361328125" y="50" width="75.482421875" textLength="75.482421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Show order </text><text xml:space="preserve" x="25.220703125" y="66" width="57.55859375" textLength="57.55859375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >summary</text></g></g><g width="160px" height="120px"  transform="translate(2060.03, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="23.927734375" y="50" width="80.14453125" textLength="80.14453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Submit order</text></g></g><g width="160px" height="120px"  transform="translate(2315.03, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="7.21044921875" y="58" width="85.5791015625" textLength="85.5791015625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >POST /orders</text></g></g><g width="208px" height="120px"  transform="translate(2570.03, 277.51) scale(1) rotate(0, 104, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="208" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="4.06494140625" y="50" width="167.8701171875" textLength="167.8701171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Validate token and payload</text></g></g><g width="200px" height="120px"  transform="translate(2873.03, 277.51) scale(1) rotate(0, 100, 60)"><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #c6dcff;fill-opacity: 1"><path d="M 50 30 L95.88403395657978,2.4695796260521266A8,8,0,0,1,104.11596604342022,2.4695796260521266 L188.5667609904994,53.140056594299644A8,8,0,0,1,188.5667609904994,66.85994340570035 L104.11596604342022,117.53042037394788A8,8,0,0,1,95.88403395657978,117.53042037394788 L11.43323900950059,66.85994340570035A8,8,0,0,1,11.43323900950059,53.140056594299644 Z Z"/></g></g><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(50, 30)"><text xml:space="preserve" x="3.693359375" y="36" width="92.61328125" textLength="92.61328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Request valid?</text></g></g><g width="160px" height="120px"  transform="translate(2893.03, 845.38) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="15.36572265625" y="50" width="73.158203125" textLength="73.158203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Return 400 </text><text xml:space="preserve" x="31.720703125" y="66" width="36.55859375" textLength="36.55859375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >errors</text></g></g><g width="212px" height="120px"  transform="translate(3168.03, 277.51) scale(1) rotate(0, 106, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="212" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="4.5234375" y="50" width="170.953125" textLength="170.953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Validate address ownership</text></g></g><g width="336px" height="120px"  transform="translate(3475.03, 277.51) scale(1) rotate(0, 168, 60)"><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #c6dcff;fill-opacity: 1"><path d="M 84 30 L165.30930882401475,0.9609611342804464A8,8,0,0,1,170.69069117598525,0.9609611342804464 L314.9049811802756,52.4660647072413A8,8,0,0,1,314.9049811802756,67.5339352927587 L170.69069117598525,119.03903886571955A8,8,0,0,1,165.30930882401475,119.03903886571955 L21.095018819724352,67.5339352927587A8,8,0,0,1,21.095018819724352,52.4660647072413 Z Z"/></g></g><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(84, 30)"><text xml:space="preserve" x="24.07275390625" y="28" width="123.744140625" textLength="123.744140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Address belongs to </text><text xml:space="preserve" x="51.32080078125" y="44" width="65.3583984375" textLength="65.3583984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >customer?</text></g></g><g width="160px" height="120px"  transform="translate(3563.03, 803.63) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="15.36572265625" y="58" width="69.2685546875" textLength="69.2685546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Return 403</text></g></g><g width="160px" height="120px"  transform="translate(3906.03, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="3.310546875" y="58" width="93.37890625" textLength="93.37890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Retrieve books</text></g></g><g width="200px" height="120px"  transform="translate(4161.03, 277.51) scale(1) rotate(0, 100, 60)"><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #c6dcff;fill-opacity: 1"><path d="M 50 30 L95.88403395657978,2.4695796260521266A8,8,0,0,1,104.11596604342022,2.4695796260521266 L188.5667609904994,53.140056594299644A8,8,0,0,1,188.5667609904994,66.85994340570035 L104.11596604342022,117.53042037394788A8,8,0,0,1,95.88403395657978,117.53042037394788 L11.43323900950059,66.85994340570035A8,8,0,0,1,11.43323900950059,53.140056594299644 Z Z"/></g></g><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(50, 30)"><text xml:space="preserve" x="21.5966796875" y="28" width="60.6962890625" textLength="60.6962890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >All books </text><text xml:space="preserve" x="28.58984375" y="44" width="42.8203125" textLength="42.8203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >found?</text></g></g><g width="160px" height="120px"  transform="translate(4181.03, 768.05) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="15.36572265625" y="58" width="69.2685546875" textLength="69.2685546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Return 404</text></g></g><g width="160px" height="120px"  transform="translate(4456.03, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="13.810546875" y="50" width="100.37890625" textLength="100.37890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Check inventory</text></g></g><g width="200px" height="120px"  transform="translate(4711.03, 277.51) scale(1) rotate(0, 100, 60)"><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #c6dcff;fill-opacity: 1"><path d="M 50 30 L95.88403395657978,2.4695796260521266A8,8,0,0,1,104.11596604342022,2.4695796260521266 L188.5667609904994,53.140056594299644A8,8,0,0,1,188.5667609904994,66.85994340570035 L104.11596604342022,117.53042037394788A8,8,0,0,1,95.88403395657978,117.53042037394788 L11.43323900950059,66.85994340570035A8,8,0,0,1,11.43323900950059,53.140056594299644 Z Z"/></g></g><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(50, 30)"><text xml:space="preserve" x="21.986328125" y="36" width="56.02734375" textLength="56.02734375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >In stock?</text></g></g><g width="160px" height="120px"  transform="translate(5246.08, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="5.25537109375" y="50" width="117.4892578125" textLength="117.4892578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Immediate delivery</text></g></g><g width="196px" height="120px"  transform="translate(4937.64, 515.43) scale(1) rotate(0, 98, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="196" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="3.78662109375" y="50" width="156.4267578125" textLength="156.4267578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Check planned deliveries</text></g></g><g width="212px" height="120px"  transform="translate(5235.03, 515.43) scale(1) rotate(0, 106, 60)"><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #c6dcff;fill-opacity: 1"><path d="M 53 30 L102.05921424118584,2.2306334483853725A8,8,0,0,1,109.94078575881416,2.2306334483853725 L199.70036978165672,53.037945159428325A8,8,0,0,1,199.70036978165672,66.96205484057168 L109.94078575881416,117.76936655161462A8,8,0,0,1,102.05921424118584,117.76936655161462 L12.299630218343292,66.96205484057168A8,8,0,0,1,12.299630218343292,53.037945159428325 Z Z"/></g></g><g><g style="stroke: #305bab;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(53, 30)"><text xml:space="preserve" x="27.71728515625" y="28" width="54.455078125" textLength="54.455078125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Delivery </text><text xml:space="preserve" x="24.193359375" y="44" width="57.61328125" textLength="57.61328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >planned?</text></g></g><g width="172px" height="120px"  transform="translate(5570.3, 515.43) scale(1) rotate(0, 86, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="172" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="5.0244140625" y="42" width="129.951171875" textLength="129.951171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Earliest delivery date</text><text xml:space="preserve" x="36.162109375" y="58" width="67.67578125" textLength="67.67578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >(simplified)</text></g></g><g width="176px" height="120px"  transform="translate(5568.3, 722.3) scale(1) rotate(0, 88, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="176" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="3.13818359375" y="50" width="137.7236328125" textLength="137.7236328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Fallback delivery days</text></g></g><g width="160px" height="120px"  transform="translate(5775.27, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 80 0 L149.7537887487647,0A8,8,0,0,1,157.51492874992732,9.940285000290661 L131.51492874992732,113.94028500029066A8,8,0,0,1,123.75378874876468,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="10.69677734375" y="50" width="82.49609375" textLength="82.49609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Get shipping </text><text xml:space="preserve" x="37.162109375" y="66" width="25.67578125" textLength="25.67578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >cost</text></g></g><g width="160px" height="120px"  transform="translate(6002.27, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="11.85546875" y="50" width="104.2890625" textLength="104.2890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Snapshot pricing</text></g></g><g width="160px" height="120px"  transform="translate(6262.44, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="16.1416015625" y="50" width="95.716796875" textLength="95.716796875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Calculate totals</text></g></g><g width="160px" height="120px"  transform="translate(6522.44, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="24.70361328125" y="50" width="78.5927734375" textLength="78.5927734375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Create order</text></g></g><g width="160px" height="120px"  transform="translate(6782.44, 277.51) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="6.03466796875" y="50" width="115.9306640625" textLength="115.9306640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Create order items</text></g></g><g width="236px" height="120px"  transform="translate(7042.44, 277.51) scale(1) rotate(0, 118, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="236" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="9.00732421875" y="50" width="185.9853515625" textLength="185.9853515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Update inventory reservations</text></g></g><g width="200px" height="120px"  transform="translate(7378.44, 277.51) scale(1) rotate(0, 100, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="200" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="5.78662109375" y="50" width="156.4267578125" textLength="156.4267578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Log inventory transaction</text></g></g><g width="180px" height="120px"  transform="translate(7678.44, 277.51) scale(1) rotate(0, 90, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><path d="M 90 0 L169.7537887487647,0A8,8,0,0,1,177.51492874992732,9.940285000290661 L151.51492874992732,113.94028500029066A8,8,0,0,1,143.7537887487647,120 L10.24621125123532,120A8,8,0,0,1,2.4850712500726653,110.05971499970934 L28.485071250072664,6.059714999709335A8,8,0,0,1,36.24621125123532,0 Z Z"/></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(30, 8)"><text xml:space="preserve" x="20.70361328125" y="50" width="82.482421875" textLength="82.482421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Return order </text><text xml:space="preserve" x="31.20361328125" y="66" width="57.5927734375" textLength="57.5927734375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >response</text></g></g><g width="188px" height="120px"  transform="translate(7958.44, 277.51) scale(1) rotate(0, 94, 60)"><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #fff6b6;fill-opacity: 1"><rect x="0" y="0" width="188" height="120" rx="8" /></g></g><g><g style="stroke: #af7e02;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="2.900390625" y="50" width="150.19921875" textLength="150.19921875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >Show confirmation page</text></g></g><g width="160px" height="120px"  transform="translate(8483.37, 585.56) scale(1) rotate(0, 80, 60)"><g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #adf0c7;fill-opacity: 1"><rect x="0" y="0" width="160" height="120" rx="59" /></g></g><g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 16)"><text xml:space="preserve" x="51.544921875" y="50" width="24.91015625" textLength="24.91015625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >End</text></g></g><g width="108px" height="0px"  transform="translate(407.67, 337.51) scale(1) rotate(0, 54, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 108 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(108, 0)  rotate(0) "  /> </g><g width="110px" height="0px"  transform="translate(675.67, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> </g><g width="143.9px" height="130.05px"  transform="translate(907.67, 397.51) scale(1) rotate(0, 71.95, 65.025)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 0 122.05232472278203 Q 0 130.05232472278203 8 130.05232472278203 L 143.89770637721813 130.05232472278203" clip-path="url(#LineHeadMask0ub6D6)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(143.89770637721813, 130.05232472278203)  rotate(0) "  /> <clipPath id="LineHeadMask0ub6D6">
+				<path d="M -2 -2 M -2 37.38000383883488 L 11.5 37.38000383883488 L 11.5 59.38000383883488 L -2 59.38000383883488 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="23" height="20" transform="translate(-11.5, 39.38000383883488) scale(1) rotate(0)"><text xml:space="preserve" x="0.7130050659179688" y="14" width="21.573989868164062" textLength="21.573989868164062" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >NO</text></g></g><g width="243.91px" height="0px"  transform="translate(1029.67, 337.51) scale(1) rotate(0, 121.955, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 243.90740575593736 0" clip-path="url(#LineHeadMaskxkBjqH)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(243.90740575593736, 0)  rotate(0) "  /> <clipPath id="LineHeadMaskxkBjqH">
+				<path d="M -2 -2 M 107.95370287796868 -2 L 133.95370287796868 -2 L 133.95370287796868 10 L 107.95370287796868 10 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="24" height="20" transform="translate(109.95370287796868, -10) scale(1) rotate(0)"><text xml:space="preserve" x="0.303009033203125" y="14" width="23.39398193359375" textLength="23.39398193359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >YES</text></g></g><g width="116.42px" height="130.05px"  transform="translate(1211.57, 397.51) scale(1) rotate(0, 58.21, 65.025)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 130.05232472278203 L 108.41715496804318 130.05232472278203 Q 116.41715496804318 130.05232472278203 116.41715496804318 122.05232472278203 L 116.41715496804318 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(116.41715496804318, 0)  rotate(-90) "  /> </g><g width="110.45px" height="0px"  transform="translate(1403.58, 337.51) scale(1) rotate(0, 55.225, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110.45153069357366 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110.45153069357366, 0)  rotate(0) "  /> </g><g width="110px" height="0px"  transform="translate(1702.03, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> </g><g width="110px" height="0px"  transform="translate(1950.03, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> </g><g width="110px" height="0px"  transform="translate(2220.03, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> </g><g width="110px" height="0px"  transform="translate(2460.03, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> </g><g width="95px" height="0px"  transform="translate(2778.03, 337.51) scale(1) rotate(0, 47.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 95 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(95, 0)  rotate(0) "  /> </g><g width="0px" height="447.88px"  transform="translate(2973.03, 397.51) scale(1) rotate(0, 0, 223.94)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 0 447.87757111962674" clip-path="url(#LineHeadMaskBDMDV1)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(0, 447.87757111962674)  rotate(90) "  /> <clipPath id="LineHeadMaskBDMDV1">
+				<path d="M -2 -2 M -2 211.93878555981337 L 11.5 211.93878555981337 L 11.5 233.93878555981337 L -2 233.93878555981337 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="23" height="20" transform="translate(-11.5, 213.93878555981337) scale(1) rotate(0)"><text xml:space="preserve" x="0.7130050659179688" y="14" width="21.573989868164062" textLength="21.573989868164062" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >NO</text></g></g><g width="95px" height="0px"  transform="translate(3073.03, 337.51) scale(1) rotate(0, 47.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 95 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(95, 0)  rotate(0) "  /> </g><g width="5510.34px" height="349.83px"  transform="translate(2973.03, 645.56) scale(1) rotate(0, 2755.17, 174.915)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 319.8254629792864 L 0 341.8254629792864 Q 0 349.8254629792864 7.999999999999999 349.8254629792864 L 5462.759053128284 349.8254629792864 Q 5470.759053128284 349.8254629792864 5470.759053128284 341.8254629792864 L 5470.759053128284 8 Q 5470.759053128284 0 5478.759053128284 0 L 5510.344870036341 0" clip-path="url(#LineHeadMaskEY6Veo)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(5510.344870036341, 0)  rotate(0) "  /> <clipPath id="LineHeadMaskEY6Veo">
+				<path d="M -2 -2 M 2900.0851665078135 337.8254629792864 L 2928.0851665078135 337.8254629792864 L 2928.0851665078135 359.8254629792864 L 2900.0851665078135 359.8254629792864 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="26" height="20" transform="translate(2902.0851665078135, 339.8254629792864) scale(1) rotate(0)"><text xml:space="preserve" x="0.47701263427734375" y="14" width="25.045974731445312" textLength="25.045974731445312" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >End</text></g></g><g width="95px" height="0px"  transform="translate(3380.03, 337.51) scale(1) rotate(0, 47.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 95 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(95, 0)  rotate(0) "  /> </g><g width="0px" height="406.12px"  transform="translate(3643.03, 397.51) scale(1) rotate(0, 0, 203.06)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 0 406.12084232605685" clip-path="url(#LineHeadMaskSvgj4D)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(0, 406.12084232605685)  rotate(90) "  /> <clipPath id="LineHeadMaskSvgj4D">
+				<path d="M -2 -2 M -2 30.473328704963464 L 11.5 30.473328704963464 L 11.5 52.473328704963464 L -2 52.473328704963464 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="23" height="20" transform="translate(-11.5, 32.473328704963464) scale(1) rotate(0)"><text xml:space="preserve" x="0.7130050659179688" y="14" width="21.573989868164062" textLength="21.573989868164062" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >NO</text></g></g><g width="110px" height="0px"  transform="translate(3811.03, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" clip-path="url(#LineHeadMaskj0hA9m)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> <clipPath id="LineHeadMaskj0hA9m">
+				<path d="M -2 -2 M 41 -2 L 67 -2 L 67 10 L 41 10 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="24" height="20" transform="translate(43, -10) scale(1) rotate(0)"><text xml:space="preserve" x="0.303009033203125" y="14" width="23.39398193359375" textLength="23.39398193359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >YES</text></g></g><g width="4840.34px" height="308.07px"  transform="translate(3643.03, 645.56) scale(1) rotate(0, 2420.17, 154.035)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 278.0687341857165 L 0 300.0687341857165 Q 0 308.0687341857165 8 308.0687341857165 L 4747.166536706085 308.0687341857165 Q 4755.166536706085 308.0687341857165 4755.166536706085 300.0687341857165 L 4755.166536706085 8 Q 4755.166536706085 0 4763.166536706085 0 L 4840.344870036341 0" clip-path="url(#LineHeadMaskvasafL)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(4840.344870036341, 0)  rotate(0) "  /> <clipPath id="LineHeadMaskvasafL">
+				<path d="M -2 -2 M 2544.2068021110285 296.0687341857165 L 2572.2068021110285 296.0687341857165 L 2572.2068021110285 318.0687341857165 L 2544.2068021110285 318.0687341857165 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="26" height="20" transform="translate(2546.2068021110285, 298.0687341857165) scale(1) rotate(0)"><text xml:space="preserve" x="0.47701263427734375" y="14" width="25.045974731445312" textLength="25.045974731445312" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >End</text></g></g><g width="110px" height="0px"  transform="translate(4051.03, 337.51) scale(1) rotate(0, 55, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 110 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110, 0)  rotate(0) "  /> </g><g width="0px" height="370.54px"  transform="translate(4261.03, 397.51) scale(1) rotate(0, 0, 185.27)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 0 370.5396363809032" clip-path="url(#LineHeadMask7Udsp6)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(0, 370.5396363809032)  rotate(90) "  /> <clipPath id="LineHeadMask7Udsp6">
+				<path d="M -2 -2 M -2 27.43602302033014 L 11.5 27.43602302033014 L 11.5 49.43602302033014 L -2 49.43602302033014 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="23" height="20" transform="translate(-11.5, 29.43602302033014) scale(1) rotate(0)"><text xml:space="preserve" x="0.7130050659179688" y="14" width="21.573989868164062" textLength="21.573989868164062" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >NO</text></g></g><g width="95px" height="0px"  transform="translate(4361.03, 337.51) scale(1) rotate(0, 47.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 95 0" clip-path="url(#LineHeadMaskqzLf1n)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(95, 0)  rotate(0) "  /> <clipPath id="LineHeadMaskqzLf1n">
+				<path d="M -2 -2 M 30.102201577155938 -2 L 56.10220157715594 -2 L 56.10220157715594 10 L 30.102201577155938 10 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="24" height="20" transform="translate(32.10220157715594, -10) scale(1) rotate(0)"><text xml:space="preserve" x="0.303009033203125" y="14" width="23.39398193359375" textLength="23.39398193359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >YES</text></g></g><g width="4222.34px" height="261.99px"  transform="translate(4261.03, 645.56) scale(1) rotate(0, 2111.17, 130.995)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 242.48752824056282 L 0 253.99449539893521 Q 0 261.9944953989352 8 261.9944953989352 L 4093.002082868512 261.9944953989352 Q 4101.002082868512 261.9944953989352 4101.002082868512 253.99449539893521 L 4101.002082868512 8 Q 4101.002082868512 0 4109.002082868512 0 L 4222.344870036341 0" clip-path="url(#LineHeadMasknIvhAq)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(4222.344870036341, 0)  rotate(0) "  /> <clipPath id="LineHeadMasknIvhAq">
+				<path d="M -2 -2 M 2217.4161991384517 249.99449539893521 L 2245.4161991384517 249.99449539893521 L 2245.4161991384517 271.9944953989352 L 2217.4161991384517 271.9944953989352 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="26" height="20" transform="translate(2219.4161991384517, 251.99449539893521) scale(1) rotate(0)"><text xml:space="preserve" x="0.47701263427734375" y="14" width="25.045974731445312" textLength="25.045974731445312" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >End</text></g></g><g width="95px" height="0px"  transform="translate(4616.03, 337.51) scale(1) rotate(0, 47.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 94.99999999999636 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(94.99999999999636, 0)  rotate(0) "  /> </g><g width="335.05px" height="0px"  transform="translate(4911.03, 337.51) scale(1) rotate(0, 167.525, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 335.04658149679744 0" clip-path="url(#LineHeadMask0j6fUC)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(335.04658149679744, 0)  rotate(0) "  /> <clipPath id="LineHeadMask0j6fUC">
+				<path d="M -2 -2 M 129.95443830646082 -2 L 155.95443830646082 -2 L 155.95443830646082 10 L 129.95443830646082 10 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="24" height="20" transform="translate(131.95443830646082, -10) scale(1) rotate(0)"><text xml:space="preserve" x="0.303009033203125" y="14" width="23.39398193359375" textLength="23.39398193359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >YES</text></g></g><g width="126.61px" height="177.93px"  transform="translate(4811.03, 397.51) scale(1) rotate(0, 63.305, 88.965)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 0 169.927114869658 Q 0 177.927114869658 8 177.927114869658 L 126.60644958938065 177.927114869658" clip-path="url(#LineHeadMask5kCaTm)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(126.60644958938065, 177.927114869658)  rotate(0) "  /> <clipPath id="LineHeadMask5kCaTm">
+				<path d="M -2 -2 M -2 29.713808180647455 L 11.5 29.713808180647455 L 11.5 51.713808180647455 L -2 51.713808180647455 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="23" height="20" transform="translate(-11.5, 31.713808180647455) scale(1) rotate(0)"><text xml:space="preserve" x="0.7130050659179688" y="14" width="21.573989868164062" textLength="21.573989868164062" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >NO</text></g></g><g width="101.39px" height="0px"  transform="translate(5133.64, 575.43) scale(1) rotate(0, 50.695, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 101.39355041061935 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(101.39355041061935, 0)  rotate(0) "  /> </g><g width="123.27px" height="0px"  transform="translate(5447.03, 575.43) scale(1) rotate(0, 61.635, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 123.2675426622809 0" clip-path="url(#LineHeadMasknRdUJ0)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(123.2675426622809, 0)  rotate(0) "  /> <clipPath id="LineHeadMasknRdUJ0">
+				<path d="M -2 -2 M 47.49584995742443 -2 L 73.49584995742444 -2 L 73.49584995742444 10 L 47.49584995742443 10 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="24" height="20" transform="translate(49.49584995742443, -10) scale(1) rotate(0)"><text xml:space="preserve" x="0.303009033203125" y="14" width="23.39398193359375" textLength="23.39398193359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >YES</text></g></g><g width="227.27px" height="146.86px"  transform="translate(5341.03, 635.43) scale(1) rotate(0, 113.635, 73.43)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 0 138.86486318287007 Q 0 146.86486318287007 8 146.86486318287007 L 227.2675426622809 146.86486318287007" clip-path="url(#LineHeadMaskXIzQy9)"/> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(227.2675426622809, 146.86486318286916)  rotate(0) "  /> <clipPath id="LineHeadMaskXIzQy9">
+				<path d="M -2 -2 M -2 35.88045311243557 L 11.5 35.88045311243557 L 11.5 57.88045311243557 L -2 57.88045311243557 M -2 -2 L 10301.33 -2 L 10301.33 1564.6 L -2 1564.6" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="23" height="20" transform="translate(-11.5, 37.88045311243557) scale(1) rotate(0)"><text xml:space="preserve" x="0.7130050659179688" y="14" width="21.573989868164062" textLength="21.573989868164062" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#222428" direction="ltr" >NO</text></g></g><g width="384.2px" height="0px"  transform="translate(5406.08, 337.51) scale(1) rotate(0, 192.1, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 9.094947017729282e-13 L 184.59902323173765 9.094947017729282e-13 Q 184.5990232317381 9.094947017729282e-13 184.5990232317381 4.547473508864641e-13 L 184.5990232317381 4.547473508864641e-13 Q 184.5990232317381 0 184.59902323173856 0 L 384.19804646347256 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(384.1980464634689, -9.094947017729282e-13)  rotate(0) "  /> </g><g width="112.98px" height="177.93px"  transform="translate(5742.3, 397.51) scale(1) rotate(0, 56.49, 88.965)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 177.9271148696589 L 104.9770852979891 177.9271148696589 Q 112.9770852979891 177.9271148696589 112.9770852979891 169.9271148696589 L 112.9770852979891 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(112.97708529798547, 0)  rotate(-90) "  /> </g><g width="110.98px" height="384.79px"  transform="translate(5744.3, 397.51) scale(1) rotate(0, 55.49, 192.395)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 384.791978052529 L 102.9770852979891 384.791978052529 Q 110.9770852979891 384.791978052529 110.9770852979891 376.791978052529 L 110.9770852979891 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(110.97708529798547, 9.094947017729282e-13)  rotate(-90) "  /> </g><g width="82px" height="0px"  transform="translate(5920.27, 337.51) scale(1) rotate(0, 41, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 82 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(82, 0)  rotate(0) "  /> </g><g width="100.16px" height="0px"  transform="translate(6162.27, 337.51) scale(1) rotate(0, 50.08, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 100.16414736623847 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(100.16414736623847, 0)  rotate(0) "  /> </g><g width="100px" height="0px"  transform="translate(6422.44, 337.51) scale(1) rotate(0, 50, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 100 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(100, 0)  rotate(0) "  /> </g><g width="100px" height="0px"  transform="translate(6682.44, 337.51) scale(1) rotate(0, 50, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 100 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(100, 0)  rotate(0) "  /> </g><g width="100px" height="0px"  transform="translate(6942.44, 337.51) scale(1) rotate(0, 50, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 100 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(100, 0)  rotate(0) "  /> </g><g width="100px" height="0px"  transform="translate(7278.44, 337.51) scale(1) rotate(0, 50, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 100 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(100, 0)  rotate(0) "  /> </g><g width="115px" height="0px"  transform="translate(7578.44, 337.51) scale(1) rotate(0, 57.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 115 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(115, 0)  rotate(0) "  /> </g><g width="115px" height="0px"  transform="translate(7843.44, 337.51) scale(1) rotate(0, 57.5, 0)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 115 0" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(115, 0)  rotate(0) "  /> </g><g width="336.94px" height="308.05px"  transform="translate(8146.44, 337.51) scale(1) rotate(0, 168.47, 154.025)"><path stroke-linecap="butt" 
+			stroke="#908e8e" stroke-width="2" fill="transparent"
+			d="M 0 0 L 266.67266946046584 0 Q 274.67266946046584 0 274.67266946046584 8 L 274.67266946046584 300.05210814034126 Q 274.67266946046584 308.05210814034126 282.67266946046584 308.05210814034126 L 336.93609470983574 308.05210814034126" /> <use xlink:href="#LineHeadArrow2" fill="#908e8e"
+			 transform="translate(336.93609470983574, 308.05210814034217)  rotate(0) "  /> </g><metadata>
+							<sv>
+								<x>-14829.538598440555</x>
+								<y>6187.699567605318</y>
+								<width>1718</width>
+								<height>1276</height>
+							</sv>
+						</metadata></svg>
